@@ -52,7 +52,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **R.** Nosotros no hacemos activismo: hacemos periodismo para la transformación social, transformamos vidas, pero no lo hacemos nosotros. Fundación La Nación, a través de los contenidos que producimos en Comunidad, es el medio para lograrlo: advertimos sobre una problemática, la contamos de forma tal que se entienda su complejidad, y favorecemos la posibilidad de que la audiencia pase de una posición pasiva a una activa. Muchos pasan de lectores a ciudadanos comprometidos con el cambio social al conectar con las ONG e iniciativas que nosotros visibilizamos. No somos protagonistas de la historia, somos articuladores de un proceso social. Nuestro periodismo detecta, visibiliza, conecta, moviliza, articula y puede contribuir a generar condiciones para que otros actores produzcan las transformaciones.
 
-> “Somos rigurosos, éticos, veraces, transparentes, pero tenemos una intención, una estrategia para que la audiencia pueda apoyar iniciativas que ayuden a restaurar derechos fundamentales”.
+> “Somos rigurosos, éticos, veraces, transparentes, pero tenemos una intención, una estrategia para que la audiencia pueda apoyar iniciativas que ayuden a restaurar derechos fundamentales”
 
 **P. Además de la transformación social, ¿cómo miden el alcance?**
 
@@ -62,7 +62,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **R.** Voy a ser muy sincero, transparente y prudente. En un contexto muy crítico del país y de la industria de los medios en general, algunos proyectos permitieron generar ingresos. Y lógicamente nuestro periodismo abona a las métricas generales de La Nación con nuestro alcance, nuestro engagement y nuestro periodismo de calidad. La Nación es uno de los medios de habla hispana con mayor reconocimiento internacional por su narrativa digital, periodismo de datos, diseño, innovación y calidad de contenidos. Y desde Fundación La Nación hemos hecho nuestro aporte a ese prestigio: en los últimos cinco años fuimos reconocidos por ONA, SIP, FOPEA, ADEPA, entre otras organizaciones.
 
-> “Nuestro primer paso es escuchar, escuchar para desafiar nuestras hipótesis y llegar al ángulo periodístico más útil para favorecer una transformación social”.
+> “Nuestro primer paso es escuchar, escuchar para desafiar nuestras hipótesis y llegar al ángulo periodístico más útil para favorecer una transformación social”
 
 **P. Aun así, han empezado a buscar financiación propia.**
 
@@ -76,7 +76,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **R.** Tenemos que entender que el periodismo tiene que ser un producto y tiene que ser sostenible. Si a nadie le sirve lo que hacemos, o lo esquivan, ¿qué sentido tiene? Eso nos llevó a profundizar nuestro periodismo constructivo hasta llevarlo hacia un periodismo útil, un periodismo que opera como herramienta de transformación. Y cuando el periodismo es útil tenés un producto. Yo no leo una newsletter que no me es útil, no escucho un podcast que no me ofrece algo. Creo, entonces, que el periodismo para la transformación social es un enfoque y un método periodístico que se convirtió en nuestro producto editorial.
 
-> “Si solamente denunciamos, pero no le damos a la audiencia material riguroso de qué podría estar haciendo el Estado y no hace, puede que estemos privando a la audiencia de información útil en términos cívicos”.
+> “Si solamente denunciamos, pero no le damos a la audiencia material riguroso de qué podría estar haciendo el Estado y no hace, puede que estemos privando a la audiencia de información útil en términos cívicos”
 
 **P. ¿El resto del periódico comprende la labor de su sección?**
 
