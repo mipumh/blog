@@ -1,6 +1,5 @@
 ---
 layout: post
-published: false
 title: "Javier Drovetto (La Nación): “El periodismo para la transformación social es un método que se convirtió en nuestro producto editorial”"
 slug: javier-drovetto-periodismo-transformacion-social
 description: "Entrevista con Javier Drovetto (La Nación) sobre periodismo para la transformación social: escucha activa, continuidad, medición del impacto y financiación."
