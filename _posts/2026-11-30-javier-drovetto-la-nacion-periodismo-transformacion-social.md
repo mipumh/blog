@@ -45,7 +45,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **P. ¿No es un modelo ajeno a esa clásica visión del periodismo como algo aséptico y objetivo?**
 
-**R.** Yo digo que hago periodismo con intención, y eso no me hace sonrojar. En algún otro momento podría haber pensado que eso es “hacer periodismo poco objetivo” porque es intencionado. Pero nuestra intención es sostener una conversación pública sobre determinados temas relacionados casi exclusivamente con problemáticas que vulneran derechos fundamentales de niños y adolescentes. Entonces, puedo afirmar que, en términos periodísticos, somos rigurosos, éticos, veraces, transparentes, pero tenemos una intención, una estrategia para que la audiencia pueda apoyar iniciativas que ayuden a restaurar derechos fundamentales.
+**R.** Yo digo que hago periodismo con intención, y eso no me hace sonrojar. En algún otro momento podría haber pensado que eso es “hacer periodismo poco objetivo” porque es intencionado. Pero nuestra intención es sostener una conversación pública sobre determinados temas relacionados casi exclusivamente con problemáticas que vulneran derechos fundamentales de niños y adolescentes. Entonces, puedo afirmar que, en términos periodísticos, somos rigurosos, éticos, veraces, transparentes, pero tenemos una intención, una estrategia para que la audiencia pueda apoyar iniciativas que ayuden a restaurar derechos fundamentales y, al mismo tiempo, genere impacto en la conversación pública.
 
 **P. ¿Y dónde está la frontera con el activismo?**
 
