@@ -33,7 +33,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **P. ¿Y se logró ese objetivo tan específico?**
 
-**R.** Puede sonar un número muy chiquito en términos periodísticos, pero es un logro para golpearse el pecho. Es el proyecto que más impacta en la salud mental de nuestro equipo porque es donde podemos ver con mucha satisfacción lo que podemos aportar como periodistas. En Argentina hay 2.000 niños y adolescentes apartados de su familia y en situación de adoptabilidad. Este año logramos que 10 de esos niños consiguieran una familia a partir de la reportería periodística que hicimos. Y cuando digo que lo hicimos en La Nación me refiero a todo el ecosistema del medio: el sitio, el diario impreso, el canal de noticias, las newsletters, YouTube, las redes y cualquier plataforma donde el medio esté presente.
+**R.** Puede sonar un número muy chiquito en términos periodísticos, pero es un logro del que podemos sentirnos orgullosos. Es el proyecto que más impacta en la salud mental de nuestro equipo porque es donde podemos ver con mucha satisfacción lo que podemos aportar como periodistas. En Argentina hay 2.000 niños y adolescentes apartados de su familia y en situación de adoptabilidad. Este año logramos que 10 de esos niños consiguieran una familia a partir de la reportería periodística que hicimos. Y cuando digo que lo hicimos en La Nación me refiero a todo el ecosistema del medio: el sitio, el diario impreso, el canal de noticias, las newsletters, YouTube, las redes y cualquier plataforma donde el medio esté presente.
 
 **P. ¿Cuál es la primera clave de su método periodístico?**
 
