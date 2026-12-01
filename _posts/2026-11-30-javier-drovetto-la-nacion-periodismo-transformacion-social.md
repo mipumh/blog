@@ -59,7 +59,7 @@ Javier Drovetto dirige la sección Comunidad de [La Nación](https://www.lanacio
 
 **P. Perdone que aterrice esto en lo económico, pero ¿es viable la inversión?**
 
-**R.** Voy a ser muy sincero, transparente y prudente. En un contexto muy crítico del país y de la industria de los medios en general, algunos proyectos permitieron generar ingresos. Y lógicamente nuestro periodismo abona a las métricas generales de La Nación con nuestro alcance, nuestro engagement y nuestro periodismo de calidad. La Nación es uno de los medios de habla hispana con mayor reconocimiento internacional por su narrativa digital, periodismo de datos, diseño, innovación y calidad de contenidos. Y desde Fundación La Nación hemos hecho nuestro aporte a ese prestigio: en los últimos cinco años fuimos reconocidos por ONA, SIP, FOPEA, ADEPA, entre otras organizaciones.
+**R.** Voy a ser muy sincero, transparente y prudente. En un contexto muy crítico del país y de la industria de los medios en general, algunos proyectos permitieron generar ingresos. Y lógicamente nuestro periodismo abona a las métricas generales de La Nación con nuestro alcance, nuestro engagement y nuestro periodismo de calidad. La Nación es uno de los medios de habla hispana con mayor reconocimiento internacional por su narrativa digital, periodismo de datos, diseño, innovación y calidad de contenidos. Y desde Fundación La Nación hemos hecho nuestro aporte a ese prestigio: en los últimos cinco años fuimos reconocidos por ONA, SIP, Fundación Gabo, FOPEA, ADEPA, entre otras organizaciones.
 
 > “Nuestro primer paso es escuchar, escuchar para desafiar nuestras hipótesis y llegar al ángulo periodístico más útil para favorecer una transformación social”
 
