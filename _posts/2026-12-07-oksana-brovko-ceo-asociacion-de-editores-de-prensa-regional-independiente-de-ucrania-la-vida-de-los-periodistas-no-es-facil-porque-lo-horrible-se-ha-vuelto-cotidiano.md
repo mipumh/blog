@@ -2,8 +2,8 @@
 layout: post
 published: true
 title: "Oksana Brovko, CEO, Asociación de Editores de Prensa Regional
-  Independiente de Ucrania: \"La vida de los periodistas no es fácil porque lo
-  horrible se ha vuelto cotidiano\""
+  Independiente de Ucrania: “La vida de los periodistas no es fácil porque lo
+  horrible se ha vuelto cotidiano”"
 slug: ucrania-periodismo-brovko-guerra
 description: "Entrevista con Oksana Brovko, directora ejecutiva de la AIRPPU, sobre cómo resisten los medios locales de Ucrania: drones, seguros, IA y salud mental."
 author:
@@ -25,7 +25,7 @@ En tiempos de paz basta con limitarse a ser profesional y elaborar tus artículo
 Todos vemos la influencia real: familiares en pequeñas ciudades cerca del frente que fueron evacuados utilizando nuestras guías sobre cómo hacerlo, y ves los rostros de las personas evacuadas en la zona del frente. Es algo mucho más profundo que informar o hacer análisis en tiempos de paz. Creo que ese es el cambio principal para todos nosotros.
 
 
-\[La entrevista se detiene por problemas técnicos. "Utilizo un generador porque tenemos muchos cortes de electricidad. Espero que tengamos suerte y podamos escucharnos ahora", señala Oksana.]
+\[La entrevista se detiene por problemas técnicos. “Utilizo un generador porque tenemos muchos cortes de electricidad. Espero que tengamos suerte y podamos escucharnos ahora”, señala Oksana.]
 
 
 **P. Las redacciones ucranianas tienen que innovar en condiciones muy difíciles: infraestructuras dañadas, cadenas de suministro interrumpidas y amenazas directas a la seguridad. ¿Cuáles son las innovaciones desarrolladas por los medios regionales desde el comienzo de la guerra?**
@@ -67,7 +67,7 @@ Los medios locales hacen un periodismo muy cercano en regiones pequeñas; no se 
 Al mismo tiempo, debemos mantener un modelo muy flexible de cooperación de emergencia porque cada semana seguimos teniendo casos en los que un ataque alcanza una redacción y destruye el edificio, los ordenadores portátiles y todo el equipo, y tenemos que reaccionar con rapidez. Necesitamos conseguir apoyo para esos periodistas y ayudarles incluso con un ordenador portátil para trabajar, una estación de carga, una batería externa o un chaleco antibalas. Esta respuesta de emergencia sigue siendo muy necesaria y probablemente lo será hasta el final de la guerra.
 
 
-Por tanto, debemos contar con un sistema operativo en el que no tengamos que pasar un año dando explicaciones y presentando solicitudes de ayuda; un sistema en el que podamos proporcionar a los periodistas locales los fondos de emergencia necesarios y, al mismo tiempo, mantener el apoyo estratégico. Cada semana llamamos para preguntar cómo están y si necesitan ser evacuados en ese momento. Todavía tengo un par de redacciones en mi lista que literalmente viven "sentados sobre las maletas", con todo preparado para huir. Nuestra organización quiere garantizarles la posibilidad de evacuación.
+Por tanto, debemos contar con un sistema operativo en el que no tengamos que pasar un año dando explicaciones y presentando solicitudes de ayuda; un sistema en el que podamos proporcionar a los periodistas locales los fondos de emergencia necesarios y, al mismo tiempo, mantener el apoyo estratégico. Cada semana llamamos para preguntar cómo están y si necesitan ser evacuados en ese momento. Todavía tengo un par de redacciones en mi lista que literalmente viven “sentados sobre las maletas”, con todo preparado para huir. Nuestra organización quiere garantizarles la posibilidad de evacuación.
 
 
 **P. Usted fundó el Fondo Internacional de Seguros para Periodistas, abordando uno de los desafíos más urgentes a los que se enfrentan en entornos peligrosos. ¿Qué carencias identificó en la protección de los periodistas y cómo debería replantearse la comunidad mediática internacional su enfoque respecto a la seguridad física, los seguros y el bienestar profesional de los informadores?**
@@ -85,16 +85,16 @@ Para cada equipo que viaja al frente durante varios días hay que gestionar un s
 Pero tener un seguro no es suficiente; por supuesto, lo esencial es protegerlos con equipamiento como chalecos antibalas y cascos, y darles formación: cursos de primeros auxilios médicos sobre cómo detener una hemorragia o cómo actuar si ves un dron. 
 
 
-Además, en muchas regiones, si llevas un chaleco antibalas y un casco identificados según el protocolo internacional con la palabra "PRENSA" o utilizas vehículos rotulados, los rusos usan las cámaras de sus drones para identificarte. Más del 70% de algunas regiones está bajo ocupación y las fuerzas rusas están muy cerca del territorio no ocupado, así que cuando envían drones, si ven el distintivo de "PRENSA", lanzan una bomba desde el dron directamente contra ese equipo o esa persona.
+Además, en muchas regiones, si llevas un chaleco antibalas y un casco identificados según el protocolo internacional con la palabra “PRENSA” o utilizas vehículos rotulados, los rusos usan las cámaras de sus drones para identificarte. Más del 70% de algunas regiones está bajo ocupación y las fuerzas rusas están muy cerca del territorio no ocupado, así que cuando envían drones, si ven el distintivo de “PRENSA”, lanzan una bomba desde el dron directamente contra ese equipo o esa persona.
 
 
-Ya nadie en Ucrania va al frente con el distintivo de "PRENSA" y, sin embargo, cuando vuelves a la cuestión de la protección mediante seguros, según los protocolos actuales necesitas estar identificado como periodista. Así que ha llegado el momento de cambiar las normas internacionales. ¿Qué significa ser periodista en zonas de guerra y cómo podemos protegernos?
+Ya nadie en Ucrania va al frente con el distintivo de “PRENSA” y, sin embargo, cuando vuelves a la cuestión de la protección mediante seguros, según los protocolos actuales necesitas estar identificado como periodista. Así que ha llegado el momento de cambiar las normas internacionales. ¿Qué significa ser periodista en zonas de guerra y cómo podemos protegernos?
 
 
 Muchos de nuestros equipos que acuden ahora mismo al frente nos transmiten una demanda muy clara: también necesitan dispositivos antidrones, porque el zumbido de los drones es constante y puedes convertirte en objetivo en cualquier momento; la única forma de sobrevivir cuando hay un dron en tu zona es esconderse, y algunos utilizan estos inhibidores o detectores. Este es un debate que debemos abordar con nuestros colegas internacionales sobre qué significa proteger a los periodistas.
 
 
-Estamos trasladando todos estos retos a nuestros colegas internacionales y también a la UNESCO, para abrir este debate y dar todos los pasos necesarios para cambiar las normas frente a lo que los rusos practican: una auténtica caza de periodistas, un "safari humano" contra la prensa.
+Estamos trasladando todos estos retos a nuestros colegas internacionales y también a la UNESCO, para abrir este debate y dar todos los pasos necesarios para cambiar las normas frente a lo que los rusos practican: una auténtica caza de periodistas, un “safari humano” contra la prensa.
 
 
 **P. Es terrible.**
