@@ -1,10 +1,11 @@
 ---
 layout: post
-published: false
+published: true
 title: "Oksana Brovko, CEO, Asociación de Editores de Prensa Regional
   Independiente de Ucrania: “La vida de los periodistas no es fácil porque lo
   horrible se ha vuelto cotidiano”"
 slug: ucrania-periodismo-brovko-guerra
+description: "Entrevista con Oksana Brovko, directora ejecutiva de la AIRPPU, sobre cómo resisten los medios locales de Ucrania: drones, seguros, IA y salud mental."
 author:
   name: Jose A. García Avilés
 ---
@@ -12,11 +13,12 @@ author:
 
 ![](/blog/images/001/oksana-brovko.jpg)
 
-Oksana Brovko (Foto: Vocento).
+*Oksana Brovko (Foto: Vocento).*
 
 **P. Ha destacado la importancia de los medios locales durante la guerra en Ucrania, describiendo cómo proporcionan rutas de evacuación, información sobre ayuda humanitaria y consejos de seguridad. ¿Cómo ha cambiado el papel del periodismo local en su país desde el inicio de la guerra y hasta qué punto se ha convertido en un servicio público esencial?**
 
 **R.** Diría que no ha cambiado nada respecto al valor real de por qué importa el periodismo, porque siempre ha consistido en llevar la verdad a los lectores; simplemente han cambiado mucho el formato y el entorno en el que trabajamos y transmitimos esa verdad. Cuando observo cómo trabajan mis compañeros, especialmente en el frente, veo lo cansados que están por un lado y, por otro, cómo en condiciones de crisis todos sentimos el verdadero valor del periodismo.
+
 En tiempos de paz basta con limitarse a ser profesional y elaborar tus artículos de acuerdo con el código deontológico, pero ahora escribimos historias que pueden salvar vidas. Ahora todo tu trabajo se vuelve vital para algunas personas, y no es algo abstracto.
 
 
@@ -42,14 +44,15 @@ Para los medios independientes, esto es algo totalmente distinto, porque un medi
 
 
 Otro ámbito en el que somos innovadores es en el uso de la inteligencia artificial (IA) en las redacciones. Los medios locales son más rápidos que otros porque nos falta personal y necesitamos manos para hacer periodismo, así que innovamos usando herramientas y modelos de IA en el trabajo periodístico. 
-Por ejemplo, nuestros compañeros en Dnipró, la cuarta ciudad más grande de Ucrania, con cerca de un millón de habitantes están bajo constantes bombardeos, muy cerca del frente. Desarrollaron un pequeño asistente de IA que recopilaba información de diversas fuentes oficiales y fiables de su región sobre los cortes de electricidad y los horarios previstos de apagones y restablecimiento del suministro, porque sufrimos cortes constantemente y a menudo no puedes comprobar cuándo será el próximo apagón. Integraron esta herramienta en su sitio web y la audiencia aumentó drásticamente, porque es la información que la gente necesita ahora mismo. Fueron muy rápidos en detectar la necesidad, crear la herramienta e integrarla en su sistema editorial, y ahora tienen un gran incremento de visitas en su web.
+
+Por ejemplo, nuestros compañeros en Dnipró, la cuarta ciudad más grande de Ucrania, con cerca de un millón de habitantes, están bajo constantes bombardeos, muy cerca del frente. Desarrollaron un pequeño asistente de IA que recopilaba información de diversas fuentes oficiales y fiables de su región sobre los cortes de electricidad y los horarios previstos de apagones y restablecimiento del suministro, porque sufrimos cortes constantemente y a menudo no puedes comprobar cuándo será el próximo apagón. Integraron esta herramienta en su sitio web y la audiencia aumentó drásticamente, porque es la información que la gente necesita ahora mismo. Fueron muy rápidos en detectar la necesidad, crear la herramienta e integrarla en su sistema editorial, y ahora tienen un gran incremento de visitas en su web.
 
 
 Este es solo un ejemplo; el denominador común que une a todas esas innovaciones es que no tenemos tiempo para procrastinar. La supervivencia nos hace muy adaptables y rápidos en todas las decisiones que tomamos, y eso nos ayuda a seguir creciendo incluso en estas condiciones.
 
 ![](/blog/images/001/oksana-brovko-con-felipe-vi.jpg)
 
-AIRPPU recibió el Premio 20minutos entregado por el rey Felipe VI en 2025.
+*AIRPPU recibió el Premio 20minutos entregado por el rey Felipe VI en 2025.*
 
 
 **P. Como directora ejecutiva de la Asociación de Editores de Prensa Regional Independiente de Ucrania (AIRPPU), ha coordinado el apoyo a los editores regionales independientes y ha trabajado con socios internacionales para restablecer la producción de periódicos y proteger a los periodistas. ¿Cómo podría ser más estratégica y sostenible la cooperación entre los medios ucranianos y las instituciones periodísticas europeas?**
@@ -82,7 +85,7 @@ Para cada equipo que viaja al frente durante varios días hay que gestionar un s
 Pero tener un seguro no es suficiente; por supuesto, lo esencial es protegerlos con equipamiento como chalecos antibalas y cascos, y darles formación: cursos de primeros auxilios médicos sobre cómo detener una hemorragia o cómo actuar si ves un dron. 
 
 
-Además, en muchas regiones, si llevas un chaleco antibalas y un casco identificados según el protocolo internacional con la palabra «PRENSA» o utilizas vehículos rotulados, los rusos usan las cámaras de sus drones para identificarte. Más del 70 % de algunas regiones está bajo ocupación y las fuerzas rusas están muy cerca del territorio no ocupado, así que cuando envían drones, si ven el distintivo de «PRENSA», lanzan una bomba desde el dron directamente contra ese equipo o esa persona.
+Además, en muchas regiones, si llevas un chaleco antibalas y un casco identificados según el protocolo internacional con la palabra «PRENSA» o utilizas vehículos rotulados, los rusos usan las cámaras de sus drones para identificarte. Más del 70% de algunas regiones está bajo ocupación y las fuerzas rusas están muy cerca del territorio no ocupado, así que cuando envían drones, si ven el distintivo de «PRENSA», lanzan una bomba desde el dron directamente contra ese equipo o esa persona.
 
 
 Ya nadie en Ucrania va al frente con el distintivo de «PRENSA» y, sin embargo, cuando vuelves a la cuestión de la protección mediante seguros, según los protocolos actuales necesitas estar identificado como periodista. Así que ha llegado el momento de cambiar las normas internacionales. ¿Qué significa ser periodista en zonas de guerra y cómo podemos protegernos?
@@ -94,7 +97,7 @@ Muchos de nuestros equipos que acuden ahora mismo al frente nos transmiten una d
 Estamos trasladando todos estos retos a nuestros colegas internacionales y también a la UNESCO, para abrir este debate y dar todos los pasos necesarios para cambiar las normas frente a lo que los rusos practican: una auténtica caza de periodistas, un «safari humano» contra la prensa.
 
 
-**R. Es terrible.**
+**P. Es terrible.**
 
 **P. También aumentan los problemas de salud mental, el burnout, ansiedad o depresión. ¿Cómo están afrontando esta situación las redacciones a nivel de empresa y a nivel individual?**
 
@@ -102,35 +105,36 @@ Estamos trasladando todos estos retos a nuestros colegas internacionales y tambi
 **R.** No es fácil para los periodistas en Ucrania, porque las cosas horribles son algo cotidiano y nuestra psicología intenta sobrevivir en esas condiciones, bloqueando algunas vivencias terribles. La mayoría estamos agotados física y psicológicamente.
 
 
-Durante los primeros años de la invasión a gran escala, pensamos que bastaría con crear un sistema en el que pudiera pedirse ayuda psicológica, solicitar sesiones con un psicólogo y organizar talleres de apoyo psicológico. Eso fue lo que hicimos desde nuestra asociación. Pero ningún psicólogo tenía experiencia en cómo ayudar a personas que viven en condiciones tan extremas, cuando lo pierdes todo, tu hogar o tus seres queridos, cuando tienes que informar sobre un trauma mientras tú mismo estás sufriendo ese trauma en carne propia. Pero ningún psicólogo tenía experiencia previa en algo así, y no era eficaz, porque cuando necesitas sobrevivir físicamente, no priorizas ir al psicólogo. Por eso era complicado reunir a la gente en esos talleres, ya que ir al psicólogo no formaba parte de la cultura en Ucrania antes de la guerra, y durante la guerra es muy difícil priorizar tu bienestar psicológico.
+Durante los primeros años de la invasión a gran escala, pensamos que bastaría con crear un sistema en el que pudiera pedirse ayuda psicológica, solicitar sesiones con un psicólogo y organizar talleres de apoyo psicológico. Eso fue lo que hicimos desde nuestra asociación. Pero ningún psicólogo tenía experiencia en cómo ayudar a personas que viven en condiciones tan extremas, cuando lo pierdes todo, tu hogar o tus seres queridos, cuando tienes que informar sobre un trauma mientras tú mismo estás sufriendo ese trauma en carne propia. No era eficaz, porque cuando necesitas sobrevivir físicamente, no priorizas ir al psicólogo. Por eso era complicado reunir a la gente en esos talleres, ya que ir al psicólogo no formaba parte de la cultura en Ucrania antes de la guerra, y durante la guerra es muy difícil priorizar tu bienestar psicológico.
 
 
 Vimos claramente que nuestro trabajo consistía en organizar un entorno tranquilo y ofrecer una forma amable y cercana de apoyo psicológico. En agosto probé un formato nuevo que influyó en el estado psicológico de las redacciones: organizamos un campamento de recuperación y resiliencia. Invitamos a 15 periodistas que cubren el frente y fueron al oeste de Ucrania, a las montañas, a un entorno pacífico, y pudieron venir con sus familias. Así que muchos vinieron con sus hijos y pasaron una semana en un hotel, con la opción de hacerse un chequeo médico o simplemente dormir y pasear. Y fue el mejor apoyo psicológico.
 
 
-Para ayudar psicológicamente a los periodistas en Ucrania, debemos pensar también en las familias, porque s son madres y padres que piensan ante todo en la seguridad de los suyos y están exhaustos, y ayudarles a pasar más de tiempo con sus hijos es un verdadero apoyo psicológico. Probamos otros formatos, como estancias de recuperación en el extranjero para que los periodistas pudieran dormir, respirar aire puro y hablar con colegas internacionales, pero nadie lograba dormir por la noche debido a las sirenas y las alarmas, porque sus familias seguían en Ucrania mientras ellos estaban fuera. Aquello no era la mejor opción. En cambio, cuando dentro de Ucrania tienen la oportunidad de pasar tiempo con sus familias en una región segura del país, ha sido el mejor apoyo psicológico posible.
+Para ayudar psicológicamente a los periodistas en Ucrania, debemos pensar también en las familias, porque son madres y padres que piensan ante todo en la seguridad de los suyos y están exhaustos, y ayudarles a pasar más tiempo con sus hijos es un verdadero apoyo psicológico. Probamos otros formatos, como estancias de recuperación en el extranjero para que los periodistas pudieran dormir, respirar aire puro y hablar con colegas internacionales, pero nadie lograba dormir por la noche debido a las sirenas y las alarmas, porque sus familias seguían en Ucrania mientras ellos estaban fuera. Aquello no era la mejor opción. En cambio, cuando dentro de Ucrania tienen la oportunidad de pasar tiempo con sus familias en una región segura del país, ha sido el mejor apoyo psicológico posible.
 
 ![](/blog/images/001/oksana-brojko-valladolid.jpg)
 
-Oksana Brovko interviene en el Encuentro Internacional de Periodismo Miguel Delibes en octubre de 2026. (Foto: El Norte de Castilla).
+*Oksana Brovko interviene en el Encuentro Internacional de Periodismo Miguel Delibes en octubre de 2026 (Foto: El Norte de Castilla).*
 
 
 **P. No puedo imaginar por lo que están pasando muchos periodistas en esa situación tan larga y difícil. Recientemente ha participado en foros internacionales sobre medios de comunicación, como el 15º Congreso de Medios y el Encuentro de Periodismo en Valladolid. ¿Cuáles son las lecciones que los medios deberían extraer sobre el futuro del periodismo independiente?**
 
 
-**R.** Hablé sobre lo que hemos aprendido y cómo mantener el periodismo en tiempos de crisis. Si observamos la situación en todo el mundo, incluido Rusia, China y Estados Unidos, diría que lo más importante para preservar un periodismo de calidad es prepararse para trabajar en tiempos de crisis. Y ello significa pensar en las personas, en el equipo que trabaja en tu redacción. 
+**R.** Hablé sobre lo que hemos aprendido y cómo mantener el periodismo en tiempos de crisis. Si observamos la situación en todo el mundo, incluidos Rusia, China y Estados Unidos, diría que lo más importante para preservar un periodismo de calidad es prepararse para trabajar en tiempos de crisis. Y ello significa pensar en las personas, en el equipo que trabaja en tu redacción. 
 
 
 Es clave entrenar a los equipos: no basta con redactar protocolos o tener un plan A y un plan B, sino que hay que practicarlos. ¿Qué harás si estalla una crisis? Si sabes qué hacer y tu equipo está entrenado, aumentan tus posibilidades de sobrevivir en el futuro, por muy difícil que sea ese futuro.
 
 
-Eso quedó muy claro en 2022: antes de que comenzara la invasión a gran escala, hablamos mucho sobre una posible guerra. Creíamos que estábamos preparados para una evacuación, pero no lo estábamos, porque en un instante puedes perder tus ingresos, o tienes que evacuar a sus familias. Para mantener los medios independientes como una fuente fiable y activo en tu comunidad, la preparación es esencial; lo digo como alguien que jamás pensó que viviría en tiempos de guerra.
+Eso quedó muy claro en 2022: antes de que comenzara la invasión a gran escala, hablamos mucho sobre una posible guerra. Creíamos que estábamos preparados para una evacuación, pero no lo estábamos, porque en un instante puedes perder tus ingresos, o tienes que evacuar a tu familia. Para mantener los medios independientes como una fuente fiable y activa en tu comunidad, la preparación es esencial; lo digo como alguien que jamás pensó que viviría en tiempos de guerra.
 
 
 **P. ¿Cómo cree que será el panorama de los medios regionales ucranianos cinco años después de la guerra? ¿Qué debe suceder ahora para garantizar que el periodismo local independiente siga siendo un pilar sólido de la democracia durante la reconstrucción?**
 
 
 **R.** Mi primer sueño es que dentro de cinco años sigamos teniendo medios locales y regionales en Ucrania. Mi segundo sueño es que esos medios regionales y locales sean independientes, porque eso es fundamental.
+
 Ahora, cuando todo está destruido y nuestra economía está hundida, nuestros medios no pueden sobrevivir sin financiación ni sin el apoyo de socios, organizaciones e instituciones independientes. Esta situación de debilidad es un caldo de cultivo muy propicio para que los políticos y las autoridades locales intenten influir en los contenidos que publicamos. Por eso, espero que mantengamos la independencia de los medios locales y regionales gracias al apoyo de las alianzas internacionales.
 
 
@@ -138,6 +142,7 @@ Lo que hacemos cada día durante estos casi cinco años no es solo sobrevivir, s
 
 
 Es muy importante hacer todos estos cambios. No es fácil porque, como comentábamos antes, la mayoría trabajamos en condiciones muy duras física y psicológicamente, con recursos muy limitados, y has de encontrar esa motivación profesional interna para ti y para los compañeros que trabajan en tu redacción, para motivarles, hacer cambios y construir una organización sostenible.
+
 Es mi objetivo personal como presidenta de la asociación: mantener viva esa llama en las redacciones locales y en los equipos, mostrar esa luz al final del túnel y brindar herramientas a los medios independientes, que lamentablemente hoy no son independientes en lo financiero, pero sí en su línea editorial, para que diseñen una estrategia flexible sobre los pasos que deben dar para llegar a su audiencia, diversificar sus canales, apostar por los medios digitales y acometer esa transformación.
 
 
