@@ -23,7 +23,7 @@ author:
 
 **P. La mirada del periodista y la voz propia. Es lo que hace que *Nada importa* sea tuyo.**
 
-**R.** Fíjate: hace tres días un amigo que ahora está muy centrado en la IA y me hizo una propuesta indecente. Montar con mi voz, con ElevenLabs, una especie de consultorio en el que la gente me pregunte cosas y yo conteste en una conversación infinita, sin estar. Meter ahí todos mis libros, todos mis textos, y grabar mi voz. Entiendo por dónde va. Me pasó su experimento con su propia voz y pensé: qué miedo.
+**R.** Fíjate: hace tres días hablé con un amigo que ahora está muy centrado en la IA y me hizo una propuesta indecente. Montar con mi voz, con ElevenLabs, una especie de consultorio en el que la gente me pregunte cosas y yo conteste en una conversación infinita, sin estar. Meter ahí todos mis libros, todos mis textos, y grabar mi voz. Entiendo por dónde va. Me pasó su experimento con su propia voz y pensé: qué miedo.
 
 **P. Ponte en modo visionario: dentro de diez años, ¿hablaremos con asistentes que nos digan «te leo la carta de Jesús de hoy»?**
 
