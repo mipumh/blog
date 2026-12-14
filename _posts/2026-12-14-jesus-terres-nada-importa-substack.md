@@ -69,9 +69,13 @@ author:
 
 **R.** No tiene mucho sentido preguntarse qué habría pasado si hubiese cogido otro camino. Los caminos son una mezcla de decisiones, de circunstancias, de suerte, y vas aprendiendo de lo que te va sucediendo. Pero creo que sería bastante parecido. A mí me gusta mucho hacer cosas. Soy un *doer*, un *maker*. Y muchas no salen; muchísimas no salen. A lo que hago lo llamo experimentos, y los sigo haciendo: tengo 49 años y a lo mejor esta semana empiezo uno nuevo.
 
-Los experimentos casi siempre han salido del instinto, del latido. Cuando monté aquel blog tenía vuestra edad y lo hice porque me apetecía. No había plan de negocio. Fue una decisión muy de estómago. Y esas me han llevado por mejores caminos que las de «debería estudiar esto», «debería hacer prácticas en esta agencia». Si volviese atrás, quizá haría todavía más caso a la intuición.
+**P. La época universitaria es la mejor para experimentar.**
 
-A mí los clientes me pagan por mis ideas. Y yo de verdad pienso que una idea no vale nada. Ideas hay mil. Hay que hacer. Una idea que no germina no es nada. Es una frase en una libreta. La idea tiene que bajar a la tierra, ensuciarse, cambiar, y lo que tenías en la cabeza acaba siendo otra cosa. Eso solo pasa cuando lo haces.
+**R.** Los experimentos que he hecho casi siempre han salido del instinto, del latido. Cuando monté aquel blog tenía vuestra edad y lo hice porque me apetecía. No había plan de negocio. Fue una decisión muy de estómago. Y esas me han llevado por mejores caminos que las de «debería estudiar esto», «debería hacer prácticas en esta agencia». Si volviese atrás, quizá haría todavía más caso a la intuición.
+
+**P. Algunas personas no quieren experimentar ni exponer sus ideas en redes para que no se las roben.**
+
+**R.** A mí los clientes me pagan por mis ideas. Y yo de verdad pienso que una idea no vale nada. Ideas hay mil. Hay que hacer. Una idea que no germina no es nada. Es una frase en una libreta. La idea tiene que bajar a la tierra, ensuciarse, cambiar, y lo que tenías en la cabeza acaba siendo otra cosa. Eso solo pasa cuando lo haces.
 
 **P. ¿Cómo se consigue la confianza para crear tu propia publicación personal?**
 
@@ -89,4 +93,4 @@ A mí los clientes me pagan por mis ideas. Y yo de verdad pienso que una idea no
 
 **R.** Eso lo he hecho fatal. Tienes razón. Si volviera atrás, intentaría cambiarlo, porque me ha hecho mucho daño. Esa tendencia a convertir un hobby en trabajo ha acabado convirtiendo mi vida en un agobio: no tengo ningún día libre. Y es agotador. Yo también quiero jugar al Zelda; lo he empezado, pero no puedo, porque he convertido tantas aficiones en proyectos que me he ahogado yo solito.
 
-[^1]: Agradecimientos a los estudiantes de Proyectos Periodísticos I que han colaborado: Amara Cervantes Barceló, Yago Xavier Sempere Escribano, María Karina Farkas, Noelia Braceras Ibarra, Fernando Romero Ferrández y Francisco Gomis Martínez.
+[^1]: Agradezco a los estudiantes de Proyectos Periodísticos I que han colaborado en este coloquio: Amara Cervantes Barceló, Yago Xavier Sempere Escribano, María Karina Farkas, Noelia Braceras Ibarra, Fernando Romero Ferrández y Francisco Gomis Martínez.
