@@ -7,7 +7,7 @@ description: "Entrevista con Jesús Terrés, autor del boletín Nada importa, so
 author:
   name: Miguel Carvajal
 ---
-**Jesús Terrés** abrió su blog, *Nada importa*, en 2004. Tras una larga travesía en diversas revistas, en pleno marzo de 2020, decidió revivirlo desde Substack. Hoy reciben su carta de los sábados más de 38.000 personas. Ha publicado *Nada importa* (Círculo de Tiza, 2020), la novela *Buscaba la belleza* (Destino, 2023) y *Vivir sin miedo* (Destino, 2025). Ha escrito sobre gastronomía, viajes y cultura en Condé Nast Traveler, Vanity Fair y El Mundo. Fundó la agencia Lobo, que hoy dirige, y puso en marcha Guía Hedonista con Ediciones Plaza.
+**Jesús Terrés** abrió su blog, *Nada importa*, en 2004. Tras una larga travesía en diversas revistas, en pleno marzo de 2020, decidió revivirlo desde Substack. Hoy reciben su carta de los sábados más de 38.000 personas, lo que la convierte en la newsletter cultural en español con más suscriptores en la plataforma. Ha publicado *Nada importa* (Círculo de Tiza, 2020), la novela *Buscaba la belleza* (Destino, 2023) y *Vivir sin miedo* (Destino, 2025). Ha escrito sobre gastronomía, viajes y cultura en Condé Nast Traveler, Vanity Fair y El Mundo. Fundó la agencia Lobo, que hoy dirige, y puso en marcha Guía Hedonista con Ediciones Plaza. Visita las aulas de la universidad para hablar de inteligencia artificial, curación y proyectos periodísticos con el estudiantado.[^1]
 
 ![](/blog/images/001/jesus-terres.jpg)
 
@@ -88,3 +88,5 @@ A mí los clientes me pagan por mis ideas. Y yo de verdad pienso que una idea no
 **P. Parece que acabas convirtiendo cada afición en un producto.**
 
 **R.** Eso lo he hecho fatal. Tienes razón. Si volviera atrás, intentaría cambiarlo, porque me ha hecho mucho daño. Esa tendencia a convertir un hobby en trabajo ha acabado convirtiendo mi vida en un agobio: no tengo ningún día libre. Y es agotador. Yo también quiero jugar al Zelda; lo he empezado, pero no puedo, porque he convertido tantas aficiones en proyectos que me he ahogado yo solito.
+
+[^1]: Agradecimientos a los estudiantes de Proyectos Periodísticos I que han colaborado: Amara Cervantes Barceló, Yago Xavier Sempere Escribano, María Karina Farkas, Noelia Braceras Ibarra, Fernando Romero Ferrández y Francisco Gomis Martínez.
