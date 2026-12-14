@@ -93,4 +93,4 @@ author:
 
 **R.** Eso lo he hecho fatal. Tienes razón. Si volviera atrás, intentaría cambiarlo, porque me ha hecho mucho daño. Esa tendencia a convertir un hobby en trabajo ha acabado convirtiendo mi vida en un agobio: no tengo ningún día libre. Y es agotador. Yo también quiero jugar al Zelda; lo he empezado, pero no puedo, porque he convertido tantas aficiones en proyectos que me he ahogado yo solito.
 
-[^1]: Agradezco a los estudiantes de Proyectos Periodísticos I que han colaborado en este coloquio: Amara Cervantes Barceló, Yago Xavier Sempere Escribano, María Karina Farkas, Noelia Braceras Ibarra, Fernando Romero Ferrández y Francisco Gomis Martínez.
+[^1]: Gracias a los estudiantes de Proyectos Periodísticos I que han colaborado en este coloquio: Amara Cervantes Barceló, Yago Xavier Sempere Escribano, María Karina Farkas, Noelia Braceras Ibarra, Fernando Romero Ferrández y Francisco Gomis Martínez.
