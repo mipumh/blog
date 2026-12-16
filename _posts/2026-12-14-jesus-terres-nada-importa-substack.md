@@ -1,6 +1,6 @@
 ---
 layout: post
-published: true
+published: false
 title: "Jesús Terrés, autor de Nada importa: “Una idea que no germina no es nada. Es una frase en una libreta”"
 slug: jesus-terres-nada-importa-substack
 description: "Entrevista con Jesús Terrés, autor del boletín Nada importa, sobre la IA, el gusto, la constancia en Substack, su modelo de pago y el síndrome del impostor."
