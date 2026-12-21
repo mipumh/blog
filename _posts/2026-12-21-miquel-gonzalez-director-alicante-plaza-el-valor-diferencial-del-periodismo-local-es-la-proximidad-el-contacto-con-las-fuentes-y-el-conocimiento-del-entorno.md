@@ -1,16 +1,19 @@
 ---
 layout: post
-published: false
+published: true
 title: 'Miquel González, director, Alicante Plaza: “El valor diferencial del
   periodismo local es la proximidad, el contacto con las fuentes y el
-  conocimiento del entorno"'
+  conocimiento del entorno”'
 slug: periodismo-local-alicante-plaza-innovacion
+description: "Entrevista con Miquel González, director de Alicante Plaza, sobre periodismo local y económico, redacción híbrida, inteligencia artificial y audiencias."
 author:
   name: Jose A. García Avilés
 ---
 [Miquel González Ivars](https://es.linkedin.com/in/miquel-gonzalez-ivars-b54259103) (Benissa, 1975) es licenciado en Ciencias de la Información por la Universidad de Valencia y dirige [Alicante Plaza](https://alicanteplaza.es/) desde su lanzamiento en 2016. Fue director de la delegación de El Mundo en Alicante, donde se especializó en información de Comarcas y Política. Con anterioridad participó en el equipo fundacional de El Periódico de Alicante y colaboró en otros medios como La Verdad, Las Provincias y Mundo Deportivo. Ha publicado los libros Club Naútico de Calpe y 25 años de democracia en Benissa. 
 
 ![](/blog/images/001/web-07.jpg)
+
+*Miquel González, director de Alicante Plaza.*
 
 **P. Alicante Plaza ha cumplido 10 años, ¿cuál es su balance de esta primera década?**
 
@@ -24,7 +27,7 @@ Creo que cualquier empresario o lector a quien le interesa la actualidad en otro
 **P. ¿Qué necesidades detectaron en Alicante cuando pusieron en marcha el proyecto? ¿Y cuál es la propuesta de valor que ofrecen a los lectores?**
 
 
-**R.** La gran apuesta de valor es hacer periodismo económico y empresarial; eso no lo hacía nadie. Es verdad que lo que replicamos en Alicante el modelo de éxito de Valencia Plaza. Me acuerdo de que el primer año y medio estuvimos dando noticias continuamente hasta que, cuando de verdad das alguna noticia que molesta, es cuando las empresas dicen: “Ostras, estos van en serio”. Entonces hubo un par de hitos: uno fue el concurso de acreedores de FUNDESEM y otro alguna información relacionada con la constructora ECISA, cuando se vendió una parte a los cataríes. Esas dos noticias rompieron un poco los esquemas. Al principio teníamos entre 3.000 y 5.000 lectores al día, y esos dos días mucha gente nos conoció. Después vino la pandemia, que supuso un punto de inflexión para nosotros… Pero el primer año y medio fue muy duro, aunque marcamos territorio.
+**R.** La gran apuesta de valor es hacer periodismo económico y empresarial; eso no lo hacía nadie. Es verdad que replicamos en Alicante el modelo de éxito de Valencia Plaza. Me acuerdo de que el primer año y medio estuvimos dando noticias continuamente hasta que, cuando de verdad das alguna noticia que molesta, es cuando las empresas dicen: “Ostras, estos van en serio”. Entonces hubo un par de hitos: uno fue el concurso de acreedores de FUNDESEM y otro alguna información relacionada con la constructora ECISA, cuando se vendió una parte a los cataríes. Esas dos noticias rompieron un poco los esquemas. Al principio teníamos entre 3.000 y 5.000 lectores al día, y esos dos días mucha gente nos conoció. Después vino la pandemia, que supuso un punto de inflexión para nosotros… Pero el primer año y medio fue muy duro, aunque marcamos territorio.
 
 **P. ¿Qué innovaciones en la forma de trabajar o de producir los contenidos destacaría en estos últimos años?**
 
@@ -49,13 +52,16 @@ Utilizo la IA para corregir y poner negritas; te facilita mucho el trabajo. A ve
 
 ![](/blog/images/001/web-alicante.jpg)
 
+*Página de inicio de Alicante Plaza.*
+
 **P. ¿Cómo utilizan los [pódcast](https://alicanteplaza.es/podcast-de-alicante-plaza/) y los boletines como ventanas de distribución?**
+
 **R.** El boletín de la mañana está desde el primer día y a los cinco años se incorporó el de la tarde. El de la mañana siempre ha funcionado muy bien, y el de la tarde, a partir del año pasado, empezó a tener un nivel de aperturas y clics ya considerable. El primero fue más informativo y el segundo fue más una iniciativa del departamento comercial. Al principio eran más laboriosos, pero ahora son muy fáciles de hacer gracias al nuevo sistema; además, al del mediodía se le ha reducido el número de noticias y en dos minutos lo montas.
 
 
 Un producto es más informativo y otro más comercial, pero los dos tienen ya una madurez considerable en aperturas y clics. Hay mucha gente cuya obsesión es salir en la newsletter. Hay un determinado tipo de público que cree más importante la newsletter que la propia web; solo con que la noticia esté en la newsletter se da por satisfecho, aunque en la web vaya en grande, porque al llegar al correo electrónico tiene una presencia más directa y personalizada. 
 
-Los pódcasts están en continuo crecimiento, es un formato que funciona muy bien.
+Los pódcast están en continuo crecimiento, es un formato que funciona muy bien.
 
 
 
@@ -83,6 +89,8 @@ La matriz, Valencia Plaza, lanza los teletipos de ámbito de la Comunitat Valenc
 
 ![](/blog/images/001/miquel-gonzalez2.jpg)
 
+*Miquel González, durante una intervención pública.*
+
 **P. ¿Cuál es el valor diferencial que aporta el periodismo local y cómo se crea esa relación de confianza con el lector?**
 
 
@@ -96,7 +104,7 @@ Lo que hacemos nosotros es la artesanía: contacto directo con fuentes, ir a los
 **P. De esta primera década, ¿qué aprendizajes valora como director de un nuevo medio?** 
 
 
-R. Varias cosas. Primero, la gestión del equipo humano: tenerlo contento y motivado es importante. Aquí solo se fue una persona y a los tres años, tras una excedencia, volvió; el equipo sigue siendo el mismo y ha ido creciendo, así que está muy entrenado.
+**R.** Varias cosas. Primero, la gestión del equipo humano: tenerlo contento y motivado es importante. Aquí solo se fue una persona y a los tres años, tras una excedencia, volvió; el equipo sigue siendo el mismo y ha ido creciendo, así que está muy entrenado.
 
 
 Por otro lado, hay cosas ajenas a tu voluntad que son incontrolables. Hemos tenido vaivenes de audiencia porque Google cambia los algoritmos dos o tres veces al año: puedes tener un semestre bueno y al siguiente caer. Con la IA también ha cambiado: antes la gente usaba buscadores y ahora le pregunta a la IA. Por eso es fundamental publicar informaciones bien elaboradas y firmadas, para que el algoritmo asocie la firma con un experto en el tema y te posicione. Sigue siendo un campo por explorar y todavía no tenemos una receta infalible.
@@ -109,7 +117,7 @@ Podríamos tener el doble de audiencia publicando sucesos, clickbaits o vídeos 
 **P. ¿Con qué lección de estos diez años se queda?**
 
 
-R. Para mí estos diez años han sido un máster de periodismo. Yo venía de hacer 15 años de papel y esto ha sido un continuo aprendizaje. Lo bueno del digital es que tienes los datos al minuto: miro Google Analytics, sé qué se está leyendo y dónde se lee. Analizar el dato te permite reaccionar rápidamente.
+**R.** Para mí estos diez años han sido un máster de periodismo. Yo venía de hacer 15 años de papel y esto ha sido un continuo aprendizaje. Lo bueno del digital es que tienes los datos al minuto: miro Google Analytics, sé qué se está leyendo y dónde se lee. Analizar el dato te permite reaccionar rápidamente.
 
 
 Hemos aprendido casi todos que somos del mismo grupo, pero tenemos que ser diferentes. Salvo días puntuales como unas elecciones generales, no puedes hacer el mismo periódico que Valencia Plaza y Murcia Plaza; has de ser diferente, creíble y original. Sobre todo, debes tener diferenciación y autoridad: que cuando hables de un tema el lector sepa que dominas la materia y que se lo explicas sin tamiz ideológico. Tú explicas los hechos y que el lector saque sus propias conclusiones. Si quieres marcar una posición, está el artículo de opinión. La gente valora mucho esa separación de géneros: saber que hacemos información y que quien quiera opinar tiene las columnas de opinión.
@@ -119,7 +127,7 @@ Hemos aprendido casi todos que somos del mismo grupo, pero tenemos que ser difer
 **P. Pensando en un estudiante del Máster de Innovación que está desarrollando su proyecto periodístico, ¿qué le aconsejaría?**
 
 
-R. Lo primero es estar convencido de lo que haces y tener motivación. No se puede saber todo desde el principio, pero hay que asumir una etapa de prueba y error; con el tiempo, todos mejoramos y aprendemos. Sobre todo, debe controlar muy bien el contexto en el que se va a mover para no “meter la gamba”, porque va en su descrédito y la audiencia le dejará de seguir. Ha de ir creciendo poco a poco, crear contenido bueno, de calidad y diferente para que le sigan. Cuando uno tiene autoridad en el ámbito que domina, sabe de lo que habla y conoce el terreno, ya tiene mucho ganado.
+**R.** Lo primero es estar convencido de lo que haces y tener motivación. No se puede saber todo desde el principio, pero hay que asumir una etapa de prueba y error; con el tiempo, todos mejoramos y aprendemos. Sobre todo, debe controlar muy bien el contexto en el que se va a mover para no “meter la gamba”, porque va en su descrédito y la audiencia le dejará de seguir. Ha de ir creciendo poco a poco, crear contenido bueno, de calidad y diferente para que le sigan. Cuando uno tiene autoridad en el ámbito que domina, sabe de lo que habla y conoce el terreno, ya tiene mucho ganado.
 
 ![](/blog/images/001/articulos-247476.jpg)
 
@@ -139,7 +147,7 @@ También nos pasó algo curioso con un actor que salía en una serie de sobremes
 **P. ¿Cuál es el gran objetivo de Alicante Plaza para 2027?**
 
 
-**R**. El desarrollo del avatar con IA, que en breve estará más visible. Económicamente la empresa goza de muy buena salud. En audiencia, hemos tenido picos que han rozado el millón de usuarios únicos al mes y nos falta consolidar esa cifra: hay meses de 800.000 o 900.000, otros bajamos a 600.000 por los cambios de Google y luego volvemos a subir. Aunque los expertos dicen que las audiencias bajarán en todos los medios por la IA, nuestro objetivo es consolidar al menos los 900.000 usuarios fijos como media.
+**R.** El desarrollo del avatar con IA, que en breve estará más visible. Económicamente la empresa goza de muy buena salud. En audiencia, hemos tenido picos que han rozado el millón de usuarios únicos al mes y nos falta consolidar esa cifra: hay meses de 800.000 o 900.000, otros bajamos a 600.000 por los cambios de Google y luego volvemos a subir. Aunque los expertos dicen que las audiencias bajarán en todos los medios por la IA, nuestro objetivo es consolidar al menos los 900.000 usuarios fijos como media.
 
 
 A nivel interno, tenemos recorrido para mejorar en verticales como cultura y deportes. En emprendimiento e innovación contamos con nuestro anuario y los eventos, y en información municipal aportamos mucho valor diferencial. Nos falta incorporar más formato audiovisual sin saturar, y desarrollar secciones como motor o gastronomía, aunque siempre hay que casar las intenciones de la redacción con las del área comercial, que es más conservadora y solo apuesta cuando lo ve claro.
